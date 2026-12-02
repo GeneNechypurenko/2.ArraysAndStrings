@@ -1,8 +1,9 @@
 <Solution>
-  <Project Path="01.Arrays/01.Arrays.csproj" />
-  <Project Path="02.MultidimensionalArrays/02.MultidimensionalArrays.csproj" />
-  <Project Path="03.NullOperators/03.NullOperators.csproj" />
-  <Project Path="04.Strings/04.Strings.csproj" />
-  <Project Path="05.StringMethods/05.StringMethods.csproj" />
+  <Project Path="01.NullOperators/01.NullOperators.csproj" />
+  <Project Path="02.Arrays/02.Arrays.csproj" />
+  <Project Path="03.Strings/03.Strings.csproj" />
+  <Project Path="04.StringBuilder/04.StringBuilder.csproj" />
+  <Project Path="05.MultidimensionalArrays/05.MultidimensionalArrays.csproj" />
+  <Project Path="06.StringMethods/06.StringMethods.csproj" />
   <Project Path="HomeWork02/HomeWork02.csproj" />
 </Solution>

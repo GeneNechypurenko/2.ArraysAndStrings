@@ -37,7 +37,7 @@ string?[] backpack = new string?[4];                  // чотири порож
 backpack[0] = "меч";
 backpack[2] = "зілля здоров'я";
 
-for (int i = 0; i < backpack.Length; i++)
+for (int i = 0; i < backpack.Length; i++)             // Length — довжина масиву (детально — у темі масивів)
 {
     // ?? — значення або запасний варіант
     Console.WriteLine($"Слот {i + 1}: {backpack[i] ?? "(порожньо)"}");

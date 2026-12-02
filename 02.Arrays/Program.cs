@@ -52,7 +52,7 @@ Console.InputEncoding = System.Text.Encoding.UTF8;
 // ===== Створення масиву =====
 // Розмір — змінна, відома лише під час виконання. У C++ для цього потрібні були new[] і delete[]
 Console.Write("Скільки героїв у загоні? ");
-int count = int.Parse(Console.ReadLine() ?? "0");     // ?? "0" пояснимо в темі про null-оператори
+int count = int.Parse(Console.ReadLine() ?? "0");
 
 int[] levels = new int[count];                        // усі елементи = 0
 Console.WriteLine($"Створено масив з {levels.Length} елементів");
