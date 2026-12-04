@@ -48,7 +48,7 @@ else
     {
         Console.WriteLine("Вогняне заклинання! Шкода x2");
     }
-    Console.WriteLine($"Починається з \"аква\": {spell.StartsWith("аква")}");
+    Console.WriteLine($"Починається з \"аква\": {spell.Contains("аква")}");
 
     // ===== Частина рядка =====
     string capitalized = char.ToUpper(spell[0]) + spell[1..];     // перша літера велика, решта — діапазон

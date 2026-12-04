@@ -6,4 +6,5 @@
   <Project Path="05.MultidimensionalArrays/05.MultidimensionalArrays.csproj" />
   <Project Path="06.StringMethods/06.StringMethods.csproj" />
   <Project Path="HomeWork02/HomeWork02.csproj" />
+  <Project Path="HW02Solution/HW02Solution.csproj" Id="c18f552a-ea33-4a54-a09d-0fd5d681da12" />
 </Solution>
